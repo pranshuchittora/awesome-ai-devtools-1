@@ -294,6 +294,7 @@ Integrations that automatically review pull requests and suggest code fixes:
 
 Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 
+- [Agent QA](https://github.com/vostride/agent-qa) — Authors and runs natural-language regression tests for web, Android, and iOS, with reviewable run evidence. Source-available under FSL-1.1-ALv2; each release converts to Apache-2.0 after two years.
 - [Checksum AI](https://checksum.ai) — End-to-end fully autonomous QA Automation agent that generates CI/CD ready Playwright tests directly to the repository.
 - [OctoMind](https://octomind.dev) — Auto-maintenance and generated browser-based end-to-end-tests integrated into GitHub Actions, Azure DevOps and more.
 - [Traceloop](https://traceloop.com/) — Uses OpenTelemetry tracing data with generative AI to improve system reliability.
